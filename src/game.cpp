@@ -23,6 +23,9 @@ void playGame() {
 
         if (guess == target) {
             std::cout << "You win!\n";
+            if (attemptsRemaining == 5) {
+                std::cout << "Amazing! You got it on your first guess!\n";
+            }
             return;
         }
 
